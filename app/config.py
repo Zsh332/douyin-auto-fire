@@ -269,3 +269,4 @@ def _parse_webhook_headers(value: str | None) -> dict[str, str] | None:
         key, val = pair.split("=", 1)
         headers[key.strip()] = val.strip()
     return headers if headers else None
+    
